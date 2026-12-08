@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Team | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+        }
+
+        /* NAVBAR */
+        header {
+            background: #080808;
+            padding: 22px 8%;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #ff7a18;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #ff7a18;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 520px;
+            display: flex;
+            align-items: center;
+            padding: 70px 10%;
+            background: linear-gradient(120deg, #111, #292929);
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .tagline {
+            color: #ff7a18;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span,
+        h2 span {
+            color: #ff7a18;
+        }
+
+        .description {
+            color: #ccc;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            background: #ff7a18;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #e96500;
+        }
+
+        /* ABOUT */
+        .about {
+            padding: 75px 10%;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 36px;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin: auto;
+            color: #ccc;
+            line-height: 1.9;
+        }
+
+        /* TEAM */
+        .team {
+            padding: 70px 8%;
+            text-align: center;
+            background: #181818;
+        }
+
+        .section-text {
+            color: #aaa;
+            margin-bottom: 40px;
+        }
+
+        .team-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .team-card {
+            background: #252525;
+            padding: 35px 22px;
+            width: 280px;
+            border-radius: 12px;
+            border: 1px solid #383838;
+            transition: 0.3s;
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            border-color: #ff7a18;
+        }
+
+        .avatar {
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+            background: #ff7a18;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 20px;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .team-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .team-card p {
+            color: #bbb;
+            line-height: 1.6;
+        }
+
+        .team-card .role {
+            color: #ff7a18;
+            margin-bottom: 15px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #080808;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        footer h3 {
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        footer span {
+            color: #ff7a18;
+        }
+
+        footer p {
+            color: #aaa;
+            margin: 8px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .team-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .team-card {
+                width: 100%;
+                max-width: 320px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav>
+            <h2 class="logo">TEAM<span>.</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#team">Our Team</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+
+            <p class="tagline">WELCOME TO OUR WORLD</p>
+
+            <h1>
+                We Are A Team Of
+                <span>Creative Minds.</span>
+            </h1>
+
+            <p class="description">
+                We are passionate students working together,
+                learning technology and building amazing ideas.
+            </p>
+
+            <a href="#team" class="btn">Meet Our Team</a>
+
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <h2>About <span>Us</span></h2>
+
+        <p>
+            We are a group of creative and ambitious students
+            passionate about technology, innovation and teamwork.
+            Our mission is to learn, collaborate and create
+            something meaningful together.
+        </p>
+
+    </section>
+
+    <!-- TEAM MEMBERS -->
+    <section class="team" id="team">
+
+        <h2>Meet Our <span>Team</span></h2>
+
+        <p class="section-text">
+            The talented people behind our project.
+        </p>
+
+        <div class="team-container">
+
+            <div class="team-card">
+                <div class="avatar">RI</div>
+                <h3>Ridwaan Ibrahim</h3>
+                <p class="role">Computer Science Student</p>
+                <p>Passionate about technology and web development.</p>
+            </div>
+
+            <div class="team-card">
+                <div class="avatar">M1</div>
+                <h3>Member Two</h3>
+                <p class="role">Team Member</p>
+                <p>Creative thinker and technology enthusiast.</p>
+            </div>
+
+            <div class="team-card">
+                <div class="avatar">M2</div>
+                <h3>Member Three</h3>
+                <p class="role">Team Member</p>
+                <p>Interested in innovation and teamwork.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>TEAM<span>.</span></h3>
+
+        <p>Learning Together. Building Together.</p>
+
+        <p>© 2026 Our Team Portfolio. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
