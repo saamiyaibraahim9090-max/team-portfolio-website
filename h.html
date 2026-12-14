@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #3498db;
+        }
+
+        .container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 15px;
+        }
+
+        .signup-box {
+            width: 100%;
+            max-width: 680px;
+            background-color: white;
+            border-radius: 5px;
+        }
+
+        .header {
+            padding: 25px 35px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .header h1 {
+            margin: 0 0 15px;
+            font-size: 32px;
+            color: #333;
+        }
+
+        .header p {
+            color: #888;
+            margin: 0;
+        }
+
+        form {
+            padding: 28px 35px 40px;
+        }
+
+        input:not([type="checkbox"]) {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 18px;
+            border: none;
+            background-color: #f1f1f1;
+            outline: none;
+        }
+
+        .name-fields {
+            display: flex;
+            gap: 20px;
+        }
+
+        .terms {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 15px 0 35px;
+            font-size: 13px;
+            color: #888;
+        }
+
+        .terms input {
+            width: 16px;
+            height: 16px;
+        }
+
+        a {
+            color: #3498db;
+        }
+
+        button {
+            width: 150px;
+            padding: 15px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        .login {
+            color: white;
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .login a {
+            color: white;
+        }
+
+        @media (max-width: 560px) {
+            .name-fields {
+                flex-direction: column;
+                gap: 0;
+            }
+
+            .header,
+            form {
+                padding-left: 22px;
+                padding-right: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="signup-box">
+
+            <div class="header">
+                <h1>Sign Up</h1>
+                <p>Please fill in this form to create an account!</p>
+            </div>
+
+            <form>
+
+                <div class="name-fields">
+                    <input type="text" placeholder="First Name" required>
+
+                    <input type="text" placeholder="Last Name" required>
+                </div>
+
+                <input type="email" placeholder="Email" required>
+
+                <input type="password" placeholder="Password" required>
+
+                <input type="password" placeholder="Confirm Password" required>
+
+                <div class="terms">
+                    <input type="checkbox" required>
+
+                    <label>
+                        I accept the
+                        <a href="#">Terms of Use</a> &
+                        <a href="#">Privacy Policy</a>.
+                    </label>
+                </div>
+
+                <button type="submit">Sign Up</button>
+
+            </form>
+
+        </div>
+
+        <p class="login">
+            Already have an account?
+            <a href="#">Login here.</a>
+        </p>
+
+    </div>
+
+</body>
+
+</html>
